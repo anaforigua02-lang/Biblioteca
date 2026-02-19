@@ -1,4 +1,4 @@
-Gestión de Inventario (Inventory Management System)
+Gestión de Inventario (Library Management System)
 
 Este es un proyecto desarrollado en Java diseñado para optimizar el control de productos,
 stock y movimientos dentro de un entorno empresarial pequeño o mediano. Se enfoca en la eficiencia
@@ -12,11 +12,13 @@ Interfaz de Usuario: Implementación de lógica de negocio robusta.
 Persistencia de Datos: Base de Datos.
 ___________________________________________________________________________
  Tecnologías Utilizadas
-Lenguaje: Java (JDK 17+)
+ Lenguaje: Java (JDK 17+)
 Paradigma: Programación Orientada a Objetos (POO).
 Herramientas: Git para control de versiones.
 
+___________________________________________________________________________
 Instalación y Ejecución
+
 Clona el repositorio:
 Bash
 git clone https://github.com/anaforigua02-lang/NombreDeTuRepo.git
