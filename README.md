@@ -1,32 +1,31 @@
-#  Proyecto Biblioteca en Java
+ Gestión de Inventario (Inventory Management System)
+Este es un proyecto desarrollado en Java diseñado para optimizar el control de productos, stock y movimientos dentro de un entorno empresarial pequeño o mediano. Se enfoca en la eficiencia del manejo de datos y la integridad de la información.
 
-Este proyecto fue desarrollado como parte de mi formación en **Ingeniería de Sistemas**.  
-Su objetivo es simular el funcionamiento básico de una biblioteca, permitiendo registrar libros, usuarios y préstamos.
+ Características Principales
+CRUD de Productos: Registro, actualización, consulta y eliminación de ítems.
 
----
+Control de Stock: Validación automática de existencias antes de salidas.
 
-##  Características principales
-- Registro, búsqueda y eliminación de libros.  
-- Control de préstamos y devoluciones.  
-- Interfaz por consola con menús interactivos.  
-- Uso de **Programación Orientada a Objetos (POO)**.  
+Interfaz de Usuario: Implementación de lógica de negocio robusta.
 
----
+Persistencia de Datos: Base de Datos.
 
-##  Tecnologías y herramientas
-- **Lenguaje:** Java  
-- **Entorno de desarrollo:** Eclipse IDE  
-- **Paradigma:** POO  
+ Tecnologías Utilizadas
+Lenguaje: Java (JDK 17+)
 
----
+Paradigma: Programación Orientada a Objetos (POO).
 
-##  Propósito
-El proyecto tiene fines académicos y busca demostrar el uso de clases, objetos, métodos y estructuras básicas de control.  
-Además, refuerza la lógica de programación aplicada a sistemas de gestión.
+Herramientas: Git para control de versiones.
 
----
+ Instalación y Ejecución
+Clona el repositorio:
 
-##  Autora
-**Ana María Forigua Valderrama**  
-Estudiante de Ingeniería de Sistemas – Bogotá, Colombia.  
-[LinkedIn](https://www.linkedin.com/in/ana-maria-forigua-valderrama-727528367) | [GitHub](https://github.com/anaforigua02-lang)
+Bash
+
+git clone https://github.com/anaforigua02-lang/NombreDeTuRepo.git
+Abre el proyecto en tu IDE favorito (IntelliJ IDEA, Eclipse o NetBeans).
+
+Ejecuta la clase principal Main.java.
+
+Sobre la Autora
+Soy Ana María Forigua, estudiante de Ingeniería de Sistemas de 4to semestre con nivel de inglés B1. Me apasiona el desarrollo de software escalable y la resolución de problemas lógicos.
